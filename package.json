@@ -1,0 +1,13 @@
+{
+  "name": "stor-js-api",
+  "version": "1.0.0",
+  "description": "Stor Files REST API examples for Node.js",
+  "type": "module",
+  "scripts": {
+    "test:user": "node examples/user.mjs",
+    "test:files": "node examples/files.mjs",
+    "test:folders": "node examples/folders.mjs",
+    "test:all": "node examples/full-test.mjs"
+  },
+  "license": "MIT"
+}
